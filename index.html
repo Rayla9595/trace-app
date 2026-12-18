@@ -1,19 +1,31 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="zh-Hans" class="home">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>未尽 Trace</title>
-<meta name="title-zh" content="未尽">
-<meta name="title-en" content="Trace">
-<meta name="description" content="未尽：按一下就录下想法，录音和文字只存在你的 iPhone 上。Trace: capture a thought with one press; recordings stay on your iPhone.">
+<meta name="title-zh" content="未尽：心有未尽，念念成痕">
+<meta name="title-en" content="Trace: Every thought leaves a trace">
+<meta name="description" content="未尽：脑子里冒出的奇思妙想，开口就存下；想让谁听见，就分享成有声视频或图片。原始录音不可更改；无需联网，数据仅存本机。Trace: say a thought the moment it comes. Recordings become text on your iPhone and never leave it unless you share them.">
+<meta name="apple-itunes-app" content="app-id=6834312911">
+<meta name="theme-color" content="#0b0f1a">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
 <script src="lang.js"></script>
+<script src="home.js"></script>
 </head>
 <body>
-<div class="page">
+<!-- A few meteors over the rest of the page. -->
+<div class="sky" aria-hidden="true">
+  <span class="m" style="left: 62%; top: 24%; width: 150px; --a: 152deg; --t: 15s; --w: 2s; --d: 280px"></span>
+  <span class="m" style="left: 8%; top: 41%; width: 120px; --a: 34deg; --t: 19s; --w: 6s; --d: 240px"></span>
+  <span class="m" style="left: 78%; top: 58%; width: 170px; --a: 140deg; --t: 16s; --w: 11s; --d: 320px"></span>
+  <span class="m" style="left: 30%; top: 76%; width: 130px; --a: 28deg; --t: 21s; --w: 4s; --d: 260px"></span>
+</div>
+
+<div class="wrap">
   <header class="top">
     <a class="brand" href="./"><img src="icon.png" alt=""><span data-l="zh">未尽</span><span data-l="en">Trace</span></a>
     <nav>
@@ -22,41 +34,210 @@
       <span class="langs"><a href="?lang=zh">中文</a> · <a href="?lang=en">English</a></span>
     </nav>
   </header>
+</div>
 
-  <main>
-    <section class="hero">
-      <img src="icon.png" alt="">
-      <div data-l="zh">
-        <h1>未尽</h1>
-        <p class="tagline">心有未尽，念念成痕。</p>
+<main>
+  <section class="intro">
+    <div class="sky" aria-hidden="true">
+      <span class="m" style="left: 58%; top: 12%; width: 160px; --a: 148deg; --t: 11s; --w: 0s; --d: 300px; --o: .55"></span>
+      <span class="m" style="left: 76%; top: 30%; width: 120px; --a: 38deg; --t: 13s; --w: 3s; --d: 240px"></span>
+      <span class="m warm" style="left: 40%; top: 8%; width: 300px; --a: 24deg; --t: 23s; --w: 8s; --d: 520px; --b: .95"></span>
+      <span class="m" style="left: 92%; top: 52%; width: 140px; --a: 156deg; --t: 14s; --w: 6s; --d: 260px; --o: .35"></span>
+      <span class="m" style="left: 18%; top: 70%; width: 110px; --a: 30deg; --t: 17s; --w: 10s; --d: 220px"></span>
+    </div>
+    <div class="hero-row">
+      <div class="hero-text">
+        <div data-l="zh" lang="zh-Hans">
+          <p class="eyebrow">心有未尽，念念成痕</p>
+          <h1>好想法不是忘了，<br>是没来得及记下。</h1>
+          <p class="lede">未尽把“记下”缩短成一个动作：按一下，开口说。<br>录音在 iPhone 本机转成文字，原始录音不可更改；无需账号，无需联网，数据仅存本机。</p>
+        </div>
+        <div data-l="en" lang="en">
+          <p class="eyebrow">Every thought leaves a trace.</p>
+          <h1>Good ideas aren’t forgotten.<br>They slip away before you keep them.</h1>
+          <p class="lede">Trace makes keeping a thought one move: press once, and speak.<br>Your words become text right on your iPhone, and the original recording can’t be changed. No account, no internet needed, and everything stays on your device.</p>
+        </div>
+        <div class="get">
+          <a class="badge" href="https://apps.apple.com/app/id6834312911"><img src="img/app-store-badge.svg" alt="在 App Store 下载 · Download on the App Store"></a>
+          <span data-l="zh">iPhone · Apple Watch · 一次买断</span><span data-l="en">iPhone · Apple Watch · One-time purchase</span>
+        </div>
       </div>
-      <div data-l="en">
-        <h1>Trace</h1>
-        <p class="tagline">Every thought leaves a trace.</p>
+      <div class="hero-phone">
+        <div class="light" aria-hidden="true">
+          <div class="halo breath"></div>
+          <svg class="rays" width="160" height="160" viewBox="0 0 160 160">
+            <defs><radialGradient id="ray" cx="80" cy="80" r="72" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f0e4cb" stop-opacity=".6"/><stop offset="1" stop-color="#f0e4cb" stop-opacity="0"/></radialGradient></defs>
+            <g fill="url(#ray)"><polygon points="84.0,81.8 114.0,80.0 84.0,78.2"/><polygon points="75.8,81.4 36.3,120.0 78.3,84.0"/><polygon points="82.1,76.2 84.2,31.8 78.6,75.9"/><polygon points="81.0,84.3 102.9,109.8 83.9,82.1"/><polygon points="76.4,77.5 18.2,69.1 75.7,81.1"/><polygon points="84.3,79.4 123.9,52.1 82.4,76.3"/><polygon points="77.2,83.4 69.3,119.8 80.7,84.3"/><polygon points="79.8,75.6 49.4,21.1 76.6,77.3"/><polygon points="83.1,83.1 132.2,99.1 84.4,79.7"/></g>
+          </svg>
+          <div class="glow breath"></div>
+          <div class="core breath"></div>
+        </div>
+        <img class="shot" data-l="zh" src="img/list-zh.jpg" width="560" height="1217" loading="lazy" alt="未尽的卡片列表">
+        <img class="shot" data-l="en" src="img/list-en.jpg" width="560" height="1217" loading="lazy" alt="Trace’s list of cards">
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="trail">
+
+      <!-- Say -->
+      <section class="part" style="--dot: #8db3f2">
+        <div class="row">
+          <div class="text">
+            <div data-l="zh" lang="zh-Hans">
+              <p class="kicker">说</p>
+              <h2>按下去，就已经在录</h2>
+              <p>不用找 App，不用打字。一段最长 90 秒，够说完一个念头。</p>
+            </div>
+            <div data-l="en" lang="en">
+              <p class="kicker">SAY IT</p>
+              <h2>Press, and it’s already recording</h2>
+              <p>No hunting for the app, no typing. Each recording runs up to 90 seconds, long enough for one thought.</p>
+            </div>
+            <ul class="entries">
+              <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8db3f2" stroke-width="1.6" stroke-linecap="round"><rect x="7" y="2.5" width="11" height="19" rx="3"/><path d="M4.5 7v3"/></svg><span data-l="zh">操作按钮</span><span data-l="en">Action Button</span></li>
+              <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8db3f2" stroke-width="1.6"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><circle cx="17" cy="17" r="3.5"/></svg><span data-l="zh">控制中心</span><span data-l="en">Control Center</span></li>
+              <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8db3f2" stroke-width="1.6" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg><span data-l="zh">锁定屏幕</span><span data-l="en">Lock Screen</span></li>
+              <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8db3f2" stroke-width="1.6" stroke-linecap="round"><path d="M4 12h.01M8 8v8M12 5v14M16 8v8M20 12h.01"/></svg>Siri</li>
+              <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8db3f2" stroke-width="1.6" stroke-linecap="round"><rect x="6" y="6" width="12" height="12" rx="3.5"/><path d="M9 6l.8-3.5h4.4L15 6M9 18l.8 3.5h4.4L15 18"/></svg>Apple Watch</li>
+            </ul>
+            <p class="note" data-l="zh" lang="zh-Hans">在 Apple Watch 上，打开未尽就开始录，手腕轻震一下表示可以说了。<br>不方便出声的时候，也可以在列表第一格打字写下，和录音一样能合并、接着说。</p>
+            <p class="note" data-l="en" lang="en">On Apple Watch, open Trace and it starts recording; a light tap on your wrist means go ahead.<br>When you can’t speak, type in the first spot of the list. Typed cards merge and continue just like recordings.</p>
+          </div>
+          <div class="shots">
+            <img class="shot" data-l="zh" src="img/quick-zh.jpg" width="480" height="1043" loading="lazy" alt="不用打开 App 就能录的几种方式">
+            <img class="shot" data-l="en" src="img/quick-en.jpg" width="480" height="1043" loading="lazy" alt="Ways to record without opening the app">
+            <img class="shot watch" data-l="zh" src="img/watch-zh.jpg" width="300" height="358" loading="lazy" alt="Apple Watch 上正在录音">
+            <img class="shot watch" data-l="en" src="img/watch-en.jpg" width="300" height="358" loading="lazy" alt="Recording on Apple Watch">
+          </div>
+        </div>
+      </section>
+
+      <!-- Keep -->
+      <section class="part" style="--dot: #a9c3f0">
+        <div data-l="zh" lang="zh-Hans">
+          <p class="kicker">留</p>
+          <h2>录下的每一秒，都保得住</h2>
+          <div class="tiles">
+            <div><h3>本机转文字</h3><p>说完的话在 iPhone 本机自动转成文字，支持普通话和英文。</p></div>
+            <div><h3>原声不可更改</h3><p>文字可以随时改，原始录音永远原样保留。</p></div>
+            <div><h3>意外也不丢</h3><p>来电、切换耳机、App 意外退出，已经录下的都会保留。</p></div>
+            <div><h3>手表自己回传</h3><p>手表上录的，会自己传回 iPhone，送到之前手表上一直留着。</p></div>
+          </div>
+        </div>
+        <div data-l="en" lang="en">
+          <p class="kicker">KEEP IT</p>
+          <h2>Every second you record is kept</h2>
+          <div class="tiles">
+            <div><h3>Transcribed on device</h3><p>What you say becomes text on your iPhone, in Mandarin or English.</p></div>
+            <div><h3>Original audio, untouched</h3><p>Edit the text any time; the original recording always stays as it was.</p></div>
+            <div><h3>Safe from interruptions</h3><p>A call, a switch of headphones, the app quitting unexpectedly: what’s recorded is kept.</p></div>
+            <div><h3>Back from your watch</h3><p>Recordings from Apple Watch come over to iPhone by themselves, and stay on the watch until they arrive.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Return -->
+      <section class="part" style="--dot: #c9d6f2">
+        <div class="row middle">
+          <div class="shots">
+            <img class="shot" data-l="zh" src="img/line-zh.jpg" width="480" height="1043" loading="lazy" alt="一张卡片里，想法前后几次的脉络">
+            <img class="shot lower" data-l="zh" src="img/stars-zh.jpg" width="480" height="1043" loading="lazy" alt="点亮的星座">
+            <img class="shot" data-l="en" src="img/line-en.jpg" width="480" height="1043" loading="lazy" alt="How a thought changed across several recordings on one card">
+            <img class="shot lower" data-l="en" src="img/stars-en.jpg" width="480" height="1043" loading="lazy" alt="Constellations lit by recordings">
+          </div>
+          <div class="text">
+            <div data-l="zh" lang="zh-Hans">
+              <p class="kicker">回来</p>
+              <h2>看见一个想法慢慢变清楚</h2>
+              <p>过了几小时、几天又想到新的，回到那张卡片接着说。前后几次按时间排成一条线，看得见这个想法是怎么一步步长出来的。</p>
+              <p>写一句现在的看法，打上标签，以后搜得到。</p>
+              <p class="warm">每录一段得一颗星，慢慢点亮十二星座。</p>
+            </div>
+            <div data-l="en" lang="en">
+              <p class="kicker">COME BACK</p>
+              <h2>Watch a thought come into focus</h2>
+              <p>Hours or days later, when something new comes to you, go back to that card and keep talking. Each time lines up in order, so you can see how the thought grew, step by step.</p>
+              <p>Write a line on where you stand now, add tags, and find it again later.</p>
+              <p class="warm">Each recording earns a star, lighting up the twelve constellations one by one.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Share -->
+      <section class="part" style="--dot: #e2dccb">
+        <div data-l="zh" lang="zh-Hans">
+          <p class="kicker">分享</p>
+          <h2>想让谁听见，就发给谁</h2>
+          <p>有录音的卡片能做成有声视频，原声配上字幕；也可以只发图片或原始录音。背景有夜空、晴空、黄昏、晨光，也可以用已经点亮的星座图。</p>
+        </div>
+        <div data-l="en" lang="en">
+          <p class="kicker">SHARE IT</p>
+          <h2>Let the right person hear it</h2>
+          <p>A card with recordings becomes a video with your own voice and subtitles, or goes out as a picture or the original audio. Pick a night sky, a clear sky, dusk or dawn, or a constellation you’ve lit.</p>
+        </div>
+        <div class="share">
+          <figure class="film">
+            <div class="frame" data-l="zh"><img src="img/video-zh-poster.jpg" width="600" height="1067" loading="lazy" alt=""><video data-loop muted loop playsinline preload="none" poster="img/video-zh-poster.jpg" width="1080" height="1920" aria-label="有声视频示例：巨蟹座星空，光点沿圆环走，字幕是“当你意识到放弃和继续，都会让你倍感痛苦时，要怎么办才好？”"><source src="img/video-zh.mp4" type="video/mp4"></video></div>
+            <div class="frame" data-l="en"><img src="img/video-en-poster.jpg" width="600" height="1067" loading="lazy" alt=""><video data-loop muted loop playsinline preload="none" poster="img/video-en-poster.jpg" width="1080" height="1920" aria-label="Sample video: Cancer’s night sky, the light going round the ring, with the subtitle “When you realize that giving up and keeping on would both hurt, what are you supposed to do?”"><source src="img/video-en.mp4" type="video/mp4"></video></div>
+            <figcaption>
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f0e4cb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>
+              <span data-l="zh">有声视频：你的原声，光点走到哪里就播到哪里</span><span data-l="en">Video with sound: your own voice, and the light shows how far it’s played</span>
+            </figcaption>
+          </figure>
+          <div class="pictures">
+            <figure><img data-l="zh" src="img/share-night-zh.jpg" width="480" height="640" loading="lazy" alt="夜空背景的分享图片"><img data-l="en" src="img/share-night-en.jpg" width="480" height="640" loading="lazy" alt="A shared picture on the night sky"><figcaption><span data-l="zh">夜空</span><span data-l="en">Night</span></figcaption></figure>
+            <figure><img data-l="zh" src="img/share-day-zh.jpg" width="480" height="640" loading="lazy" alt="晴空背景的分享图片"><img data-l="en" src="img/share-day-en.jpg" width="480" height="640" loading="lazy" alt="A shared picture on a clear sky"><figcaption><span data-l="zh">晴空</span><span data-l="en">Clear</span></figcaption></figure>
+            <figure><img data-l="zh" src="img/share-dusk-zh.jpg" width="480" height="640" loading="lazy" alt="黄昏背景的分享图片"><img data-l="en" src="img/share-dusk-en.jpg" width="480" height="640" loading="lazy" alt="A shared picture at dusk"><figcaption><span data-l="zh">黄昏</span><span data-l="en">Dusk</span></figcaption></figure>
+            <figure><img data-l="zh" src="img/share-dawn-zh.jpg" width="480" height="640" loading="lazy" alt="晨光背景的分享图片"><img data-l="en" src="img/share-dawn-en.jpg" width="480" height="640" loading="lazy" alt="A shared picture at dawn"><figcaption><span data-l="zh">晨光</span><span data-l="en">Dawn</span></figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Yours alone -->
+      <section class="part" style="--dot: #f0e4cb">
+        <div data-l="zh" lang="zh-Hans">
+          <p class="kicker">只属于你</p>
+          <h2>你的想法，只在你的手机里</h2>
+          <div class="tiles plain">
+            <div><h3>没有账号</h3><p>不用注册，不用登录，打开就能用。</p></div>
+            <div><h3>无需联网</h3><p>录音、转写、整理，没有网络也能做。</p></div>
+            <div><h3>不上传任何内容</h3><p>没有服务器。分享和导出都由你亲手发起。App Store 隐私标签：未收集数据。</p></div>
+            <div><h3>随时带走</h3><p>全部文字和录音可以随时导出，换手机也能完整恢复。</p></div>
+          </div>
+        </div>
+        <div data-l="en" lang="en">
+          <p class="kicker">YOURS ALONE</p>
+          <h2>Your thoughts stay on your phone</h2>
+          <div class="tiles plain">
+            <div><h3>No account</h3><p>No sign-up, no sign-in. Open it and start.</p></div>
+            <div><h3>No internet needed</h3><p>Record, transcribe and organize, all offline.</p></div>
+            <div><h3>Nothing uploaded</h3><p>There’s no server. Sharing and exporting happen only when you choose. App Store privacy label: Data Not Collected.</p></div>
+            <div><h3>Take it with you</h3><p>Export all your text and recordings any time, and bring everything to a new phone.</p></div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- The brightest point, at the end of the line -->
+    <section class="end">
+      <p class="brand-line" data-l="zh" lang="zh-Hans">心有未尽，念念成痕。</p>
+      <p class="brand-line" data-l="en" lang="en">Every thought leaves a trace.</p>
+      <div class="get">
+        <a class="badge" href="https://apps.apple.com/app/id6834312911"><img src="img/app-store-badge.svg" alt="在 App Store 下载 · Download on the App Store"></a>
+        <span data-l="zh">一次买断，没有订阅，没有广告。<br>需要 iOS 26；Apple Watch 需要 watchOS 26。</span>
+        <span data-l="en">One-time purchase. No subscription, no ads.<br>Requires iOS 26; Apple Watch requires watchOS 26.</span>
       </div>
     </section>
+  </div>
+</main>
 
-    <div data-l="zh">
-      <p>想到什么，按一下就录。未尽把每段录音在 iPhone 上转成文字，变成一张卡片；同一条思路的卡片可以合并，也可以随时接着说。在 Apple Watch 上打开未尽就开始录，录音会自己传到 iPhone。</p>
-      <p>没有账号，不上传，录音和文字只存在你自己的设备上。</p>
-      <div class="cards">
-        <a class="card" href="privacy.html"><strong>隐私政策</strong><span>未尽不收集任何数据。</span></a>
-        <a class="card" href="support.html"><strong>支持</strong><span>常见问题和联系方式。</span></a>
-      </div>
-    </div>
-    <div data-l="en">
-      <p>When a thought comes, press once and say it. Trace turns each recording into text on your iPhone and keeps it as a card; cards on the same line of thought can be merged, and you can add to one any time. On Apple Watch, open Trace and it starts recording; the recording comes over to your iPhone by itself.</p>
-      <p>No account, nothing uploaded. Your recordings and text stay on your own devices.</p>
-      <div class="cards">
-        <a class="card" href="privacy.html"><strong>Privacy Policy</strong><span>Trace collects no data.</span></a>
-        <a class="card" href="support.html"><strong>Support</strong><span>Common questions and how to reach us.</span></a>
-      </div>
-    </div>
-  </main>
-
-  <footer>
-    <span data-l="zh">未尽 / Trace 开发者 · </span><span data-l="en">The developer of Trace · </span><a href="mailto:tracesupport@zohomail.cn">tracesupport@zohomail.cn</a>
-  </footer>
-</div>
+<footer>
+  <span><span data-l="zh">未尽 / Trace 开发者 · </span><span data-l="en">The developer of Trace · </span><a href="mailto:tracesupport@zohomail.cn">tracesupport@zohomail.cn</a></span>
+  <span><a href="privacy.html"><span data-l="zh">隐私政策</span><span data-l="en">Privacy Policy</span></a> · <a href="support.html"><span data-l="zh">支持</span><span data-l="en">Support</span></a></span>
+</footer>
 </body>
 </html>
